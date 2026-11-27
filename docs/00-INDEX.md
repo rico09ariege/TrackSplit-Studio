@@ -6,6 +6,16 @@
 **Type :** extension Brave / Chrome Manifest V3  
 **Fonction :** enregistrer l’audio d’un onglet, le couper, séparer 4 tiges, exporter en WAV.
 
+## Aperçus
+
+| En-tête | Enregistrement | Modèle |
+|:---:|:---:|:---:|
+| ![En-tête](screenshots/01-entete.jpg) | ![Enregistrement](screenshots/02-enregistrement.jpg) | ![Modèle](screenshots/03-modele.jpg) |
+
+| Studio | Tiges | Export |
+|:---:|:---:|:---:|
+| ![Studio](screenshots/04-studio.jpg) | ![Tiges](screenshots/05-stems.jpg) | ![Export](screenshots/06-export.jpg) |
+
 ## Sommaire
 
 | Fichier | Contenu |

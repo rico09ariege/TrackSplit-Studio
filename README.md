@@ -4,6 +4,16 @@ Recréation fonctionnelle de Sample / Sample+ sous forme d’extension Manifest 
 
 > Documentation complète — aide, utilisation, sécurité, dépannage et publication GitHub : [dossier `docs/`](docs/00-INDEX.md).
 
+## Aperçus
+
+| En-tête | Enregistrement | Modèle |
+|:---:|:---:|:---:|
+| ![En-tête du popup](docs/screenshots/01-entete.jpg) | ![Enregistrement en cours](docs/screenshots/02-enregistrement.jpg) | ![Téléchargement du modèle](docs/screenshots/03-modele.jpg) |
+
+| Studio d’édition | 4 tiges | Export |
+|:---:|:---:|:---:|
+| ![Studio d’édition](docs/screenshots/04-studio.jpg) | ![Séparation en 4 tiges](docs/screenshots/05-stems.jpg) | ![Export WAV](docs/screenshots/06-export.jpg) |
+
 ## Fonctionnalités
 
 - Capture de l’audio de l’onglet actif via `chrome.tabCapture` + AudioWorklet (`pcm-capture`, lots de 8192 frames, Int16 stéréo).
