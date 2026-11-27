@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>TrackSplit Studio</title>
+    <style>
+      :root { color-scheme: dark; }
+      * { box-sizing: border-box; }
+      html, body { margin: 0; height: 100%; overflow: hidden; font: 12px/1.4 system-ui, sans-serif; }
+      body {
+        color: #f2f3f5; background: rgba(20, 22, 28, .96);
+        border: 1px solid #373d48; border-radius: 14px; padding: 12px;
+      }
+      header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 10px; }
+      strong { font-size: 13px; }
+      .badge { color: #ff9a76; font-size: 10px; }
+      button {
+        appearance: none; border: 1px solid #343a45; background: #272b35; color: #f2f3f5;
+        border-radius: 8px; padding: 7px 10px; cursor: pointer; font: inherit; font-weight: 600;
+      }
+      button.primary { background: #ff6b3d; border-color: #ff6b3d; color: #1a1008; }
+      button.full { width: 100%; }
+      button:disabled { opacity: .5; cursor: not-allowed; }
+      .status { color: #9aa0aa; min-height: 32px; margin: 8px 0; }
+      .timer { font-variant-numeric: tabular-nums; font-size: 18px; font-weight: 700; color: #ff9a76; }
+      .row { display: flex; gap: 6px; align-items: center; }
+      .progress { height: 5px; background: #343a45; border-radius: 99px; overflow: hidden; margin: 8px 0; }
+      .fill { height: 100%; width: 0; background: #ff6b3d; }
+      .stem { display: flex; justify-content: space-between; color: #c7cbd2; padding: 3px 0; }
+      .stem span:last-child { color: #ff9a76; }
+    </style>
+  </head>
+  <body>
+    <header>
+      <strong>TrackSplit Studio</strong>
+      <span class="badge">4 tiges · libre</span>
+    </header>
+    <div class="row">
+      <button id="record" class="primary">● Enregistrer</button>
+      <span id="timer" class="timer">00:00</span>
+    </div>
+    <div id="status" class="status">Prêt.</div>
+    <div class="progress"><div id="bar" class="fill"></div></div>
+    <div id="stems"></div>
+    <div class="row" style="margin-top: 10px">
+      <button id="split" class="full">Séparer les tiges</button>
+      <button id="export">Exporter</button>
+      <button id="close" title="Fermer">✕</button>
+    </div>
+    <script src="island-frame.js"></script>
+  </body>
+</html>

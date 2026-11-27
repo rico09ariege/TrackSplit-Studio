@@ -1,0 +1,26 @@
+# Copier ce fichier à la racine du dépôt sous le nom .gitignore
+
+# Système
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Éditeurs
+.vscode/
+.idea/
+*.swp
+
+# Logs et temporaires
+*.log
+*.tmp
+*.bak
+
+# Dépendances / builds éventuels
+node_modules/
+dist/
+build/
+*.zip
+
+# Données locales à ne jamais committer
+*.onnx
+*.wav

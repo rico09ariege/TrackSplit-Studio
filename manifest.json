@@ -1,0 +1,55 @@
+{
+  "manifest_version": 3,
+  "name": "TrackSplit Studio",
+  "short_name": "TrackSplit",
+  "version": "0.4.0",
+  "description": "Record tab audio, trim it, separate stems with ONNX Runtime and export WAV.",
+  "minimum_chrome_version": "127",
+  "permissions": [
+    "activeTab",
+    "tabCapture",
+    "storage",
+    "offscreen",
+    "unlimitedStorage",
+    "downloads",
+    "scripting",
+    "tabs"
+  ],
+  "background": {
+    "service_worker": "service-worker.js",
+    "type": "module"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "TrackSplit Studio",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self' 'wasm-unsafe-eval'; object-src 'self';"
+  },
+  "cross_origin_embedder_policy": { "value": "require-corp" },
+  "cross_origin_opener_policy": { "value": "same-origin" },
+  "web_accessible_resources": [
+    {
+      "resources": ["island.html", "island-frame.js"],
+      "matches": ["<all_urls>"]
+    }
+  ],
+  "commands": {
+    "toggle-widget": {
+      "suggested_key": { "default": "Alt+Shift+S" },
+      "description": "Show or hide TrackSplit Studio on this tab"
+    }
+  }
+}

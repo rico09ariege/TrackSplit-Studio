@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>TrackSplit Studio</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header>
+      <div class="brand">
+        <span class="logo">S</span>
+        <div>
+          <h1>TrackSplit Studio</h1>
+          <p>Enregistrement · montage · séparation de tiges</p>
+        </div>
+      </div>
+      <span id="licenseBadge" class="badge">4 tiges · libre</span>
+    </header>
+
+    <section class="card" id="recordCard">
+      <div class="row">
+        <button id="recordBtn" class="btn primary">● Enregistrer cet onglet</button>
+        <span id="timer" class="timer">00:00</span>
+      </div>
+      <p id="recordStatus" class="hint">Prêt à capturer l’audio de l’onglet actif.</p>
+    </section>
+
+    <section class="card">
+      <h2>Modèle de séparation</h2>
+      <div class="row">
+        <span id="modelStatus" class="hint">Vérification…</span>
+        <button id="downloadBtn" class="btn small">Télécharger le modèle</button>
+      </div>
+      <div class="progress"><div id="downloadBar" class="progress-fill"></div></div>
+    </section>
+
+    <section class="card">
+      <h2>Enregistrements</h2>
+      <div id="recordingList" class="list"><p class="hint">Aucun enregistrement pour l’instant.</p></div>
+    </section>
+
+    <section id="editor" class="card hidden">
+      <div class="row">
+        <input id="recordName" class="name-input" aria-label="Nom de l’enregistrement" />
+        <button id="closeEditor" class="btn icon" title="Fermer">✕</button>
+      </div>
+      <canvas id="waveform" width="600" height="90"></canvas>
+      <p class="hint">Glissez les poignées orange sur la forme d’onde pour choisir la sélection.</p>
+      <div class="row trim-row">
+        <label>Début <input id="trimStart" type="number" min="0" step="0.01" value="0" /> s</label>
+        <label>Fin <input id="trimEnd" type="number" min="0" step="0.01" value="0" /> s</label>
+        <button id="applyTrim" class="btn small">Appliquer</button>
+      </div>
+
+      <div class="row playback-row">
+        <audio id="player" controls></audio>
+      </div>
+
+      <h3>Tiges</h3>
+      <button id="splitBtn" class="btn primary full">Séparer en 4 tiges</button>
+      <div id="stemProgress" class="progress"><div id="stemBar" class="progress-fill"></div></div>
+      <div id="stemList" class="stem-list"></div>
+
+      <h3>Exporter</h3>
+      <div class="row wrap">
+        <button data-export="original" class="btn small">Original (coupe)</button>
+        <button data-export="stems" class="btn small">Tiges mixées</button>
+        <button data-export="mix" class="btn small">Original + tiges (remplace la sélection)</button>
+      </div>
+    </section>
+
+    <div id="toast" class="toast hidden"></div>
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>
